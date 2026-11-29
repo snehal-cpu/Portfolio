@@ -850,3 +850,13 @@ border-radius:30px;
         font-size: 19px;
     }
 }
+
+
+.certificate-image {
+    width: 100%;
+    max-width: 250px;
+    border-radius: 12px;
+    margin-top: 15px;
+    display: block;
+}
+
