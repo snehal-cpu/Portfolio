@@ -918,3 +918,74 @@ border-radius:30px;
         grid-template-columns: 1fr;
     }
 }
+
+/* ===== ACHIEVEMENTS SECTION ===== */
+
+.achievement-grid {
+    width: 100%;
+    max-width: 1000px;
+    margin: 40px auto 0;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    align-items: stretch;
+}
+
+.achievement-card {
+    padding: 35px 28px;
+    min-height: 260px;
+    border-radius: 18px;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    transition: 0.3s ease;
+}
+
+.achievement-card:hover {
+    transform: translateY(-6px);
+    border-color: #38bdf8;
+}
+
+.achievement-card > i {
+    font-size: 42px;
+    color: #38bdf8;
+    margin-bottom: 18px;
+}
+
+.achievement-card h3 {
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.achievement-card p {
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.achievement-card .certificate-link {
+    margin-top: 15px;
+    color: #38bdf8;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.achievement-card .certificate-link i {
+    font-size: 15px;
+    margin-right: 5px;
+}
+
+.achievement-card .certificate-link:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 650px) {
+    .achievement-grid {
+        grid-template-columns: 1fr;
+        padding: 0 15px;
+    }
+}
+
