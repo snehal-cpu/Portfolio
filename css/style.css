@@ -743,65 +743,97 @@ border-radius:30px;
 }
 
 
-/* EDUCATION SECTION */
+
+/* ===== EDUCATION SECTION ===== */
 
 .education {
     padding: 80px 10%;
+    text-align: center;
 }
 
-.education-container {
-    max-width: 850px;
-    margin: 40px auto 0;
+.education-subtitle {
+    color: #94a3b8;
+    margin-top: -15px;
+    margin-bottom: 45px;
+    font-size: 15px;
 }
 
-.education-card {
+.education-wrapper {
+    max-width: 750px;
+    margin: auto;
+    text-align: left;
+}
+
+#education .education-card {
     display: flex;
     align-items: flex-start;
     gap: 25px;
-    padding: 30px;
-    border-radius: 18px;
-    background: rgba(255, 255, 255, 0.05);
-    border: 1px solid rgba(255, 255, 255, 0.12);
+    padding: 35px;
+    border-radius: 20px;
+
+    background: rgba(30, 41, 59, 0.55);
+    border: 1px solid rgba(56, 189, 248, 0.25);
+
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.2);
     transition: 0.3s ease;
 }
 
-.education-card:hover {
-    transform: translateY(-5px);
-    border-color: #8b5cf6;
+#education .education-card:hover {
+    transform: translateY(-7px);
+    border-color: #38bdf8;
+    box-shadow: 0 15px 40px rgba(56, 189, 248, 0.12);
 }
 
-.education-icon {
-    font-size: 32px;
-    color: #a78bfa;
+#education .education-icon {
+    min-width: 65px;
+    height: 65px;
+    border-radius: 16px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: rgba(56, 189, 248, 0.12);
+    color: #38bdf8;
+    font-size: 28px;
 }
 
-.education-year {
-    color: #a78bfa;
+#education .education-date {
+    color: #38bdf8;
     font-size: 14px;
     font-weight: 600;
 }
 
-.education-content h3 {
-    margin: 10px 0 5px;
+#education .education-details h3 {
+    font-size: 23px;
+    margin: 10px 0;
+    color: #ffffff;
 }
 
-.education-content h4 {
-    margin-bottom: 10px;
+#education .education-details h4 {
     color: #a78bfa;
+    margin-bottom: 15px;
 }
 
-.education-content p {
-    line-height: 1.7;
+#education .college-name,
+#education .education-description {
+    color: #cbd5e1;
+    line-height: 1.8;
 }
 
-.education-result {
-    margin: 15px 0;
+#education .cgpa {
+    display: inline-block;
+    margin: 12px 0;
+    padding: 9px 15px;
+    border-radius: 8px;
+    background: rgba(56, 189, 248, 0.1);
+    color: #38bdf8;
     font-weight: 600;
-    color: #a78bfa;
 }
 
-.education-description {
-    opacity: 0.8;
+#education .education-description {
+    margin-top: 12px;
+    font-size: 14px;
 }
 
 @media (max-width: 600px) {
@@ -809,8 +841,12 @@ border-radius:30px;
         padding: 60px 6%;
     }
 
-    .education-card {
-        padding: 20px;
+    #education .education-card {
+        padding: 22px;
         gap: 15px;
+    }
+
+    #education .education-details h3 {
+        font-size: 19px;
     }
 }
